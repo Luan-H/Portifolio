@@ -1,4 +1,4 @@
-﻿# Portfolio
+# Portfólio
 Bem-vindo ao meu portfólio! Este site foi desenvolvido para apresentar alguns dos projetos que eu criei, destacando minhas habilidades e experiência como programador.
 
 # Visão Geral do Portfólio
@@ -17,7 +17,7 @@ Este portfólio foi criado para mostrar meu trabalho de programação de forma o
 # Como Acessar
 - Você pode acessar o meu portfólio pelo seguinte link:
 
-[Portfólio de Luan Henrique](https://luan-h.github.io/Portfolio/)
+[Portfólio de Luan Henrique](https://portfolio-weld-sigma-o314o77qye.vercel.app/)
 
 # Projetos em Destaque
 - MultiAgenda: Projeto feito para faculdade, sistema de agendamentos com conexão com banco de dados e login.
@@ -26,10 +26,9 @@ Este portfólio foi criado para mostrar meu trabalho de programação de forma o
 
 # Planos Futuros
 - Criar um dashboard com todas as informações sobre as linguagens de programação que eu estou aprendendo/aprendi.
-  
+
 # Entre em Contato
 Sinta-se à vontade para entrar em contato comigo através das seguintes plataformas:
 
 [GitHub](https://github.com/Luan-H)
-[Linkedin](https://www.linkedin.com/in/luan-henrique-4a1a8123b/)
-
+[Linkedin](https://www.linkedin.com/in/luanhenriquerds/)
