@@ -4,26 +4,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luan Henrique | Portfólio</title>
+    <title>Luan Henrique | Portfólio — Desenvolvedor de Software</title>
     <meta name="description"
-        content="Portfólio de Luan Henrique - Desenvolvedor de Software e Estudante de Sistemas para Internet no IFMT.">
+        content="Portfólio de Luan Henrique — Desenvolvedor de Software e estudante no IFMT. Projetos com Python, Django, Java, Spring Boot, Flutter e PostgreSQL.">
     <meta name="author" content="Luan Henrique">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#111215">
+    <link rel="canonical" href="https://luanhenrique.dev.br/">
 
     <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+    <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://luan-h.github.io/Portfolio/">
+    <meta property="og:site_name" content="Luan Henrique | Portfólio">
+    <meta property="og:url" content="https://luanhenrique.dev.br/">
     <meta property="og:title" content="Luan Henrique | Desenvolvedor de Software">
-    <meta property="og:description" content="Portfólio online de Luan Henrique">
-    <meta property="og:image" content="https://luan-h.github.io/Portfolio/images/foto.jpeg">
+    <meta property="og:description"
+        content="Portfólio de Luan Henrique — Desenvolvedor de Software e estudante no IFMT. Projetos com Python, Django, Java, Spring Boot, Flutter e PostgreSQL.">
+    <meta property="og:image" content="https://luanhenrique.dev.br/images/foto.jpeg">
+    <meta property="og:image:alt" content="Foto de Luan Henrique">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Luan Henrique | Desenvolvedor de Software">
+    <meta name="twitter:description"
+        content="Portfólio de Luan Henrique — Desenvolvedor de Software e estudante no IFMT. Projetos com Python, Django, Java, Spring Boot, Flutter e PostgreSQL.">
+    <meta name="twitter:image" content="https://luanhenrique.dev.br/images/foto.jpeg">
 
     <!-- Favicon & Fonts -->
-    <link rel="icon" type="image/png" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
+
+    <!-- Dados Estruturados (SEO / Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Luan Henrique | Portfólio",
+          "url": "https://luanhenrique.dev.br/",
+          "inLanguage": "pt-BR"
+        },
+        {
+          "@type": "Person",
+          "name": "Luan Henrique",
+          "url": "https://luanhenrique.dev.br/",
+          "image": "https://luanhenrique.dev.br/images/foto.jpeg",
+          "jobTitle": "Desenvolvedor de Software",
+          "email": "mailto:luanhenriquehdia@gmail.com",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso (IFMT)"
+          },
+          "knowsAbout": [
+            "HTML5",
+            "CSS3",
+            "Bootstrap",
+            "JavaScript",
+            "Python",
+            "Django",
+            "Dart",
+            "Flutter",
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "Git"
+          ],
+          "sameAs": [
+            "https://github.com/Luan-H",
+            "https://www.linkedin.com/in/luanhenriquerds/"
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -86,7 +147,7 @@
                                 title="GitHub">
                                 <i class="bi bi-github"></i>
                             </a>
-                            <a href="https://www.linkedin.com/in/luan-henrique-4a1a8123b/" target="_blank"
+                            <a href="https://www.linkedin.com/in/luanhenriquerds/" target="_blank"
                                 rel="noopener noreferrer" title="LinkedIn">
                                 <i class="bi bi-linkedin"></i>
                             </a>
@@ -96,7 +157,8 @@
                         </div>
                     </div>
                     <div class="col-md-5 text-center">
-                        <img src="images/foto.jpeg" alt="Foto de Luan Henrique" class="hero-avatar img-fluid">
+                        <img src="images/foto.jpeg" alt="Foto de Luan Henrique" class="hero-avatar img-fluid"
+                            fetchpriority="high">
                     </div>
                 </div>
             </div>
@@ -183,7 +245,8 @@
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="project-box h-100 d-flex flex-column">
                             <div class="project-thumb">
-                                <img src="images/multiagenda.png" alt="MultiAgenda" class="img-fluid">
+                                <img src="images/multiagenda.png" alt="MultiAgenda" class="img-fluid" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="project-content d-flex flex-column flex-grow-1 p-4">
                                 <h3 class="project-name">MultiAgenda</h3>
@@ -211,7 +274,8 @@
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="project-box h-100 d-flex flex-column">
                             <div class="project-thumb">
-                                <img src="images/agenda.png" alt="Agenda de contatos" class="img-fluid">
+                                <img src="images/agenda.png" alt="Agenda de contatos" class="img-fluid" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="project-content d-flex flex-column flex-grow-1 p-4">
                                 <h3 class="project-name">Agenda de contatos</h3>
@@ -238,7 +302,8 @@
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="project-box h-100 d-flex flex-column">
                             <div class="project-thumb">
-                                <img src="images/amoranimal.png" alt="Amor Animal" class="img-fluid">
+                                <img src="images/amoranimal.png" alt="Amor Animal" class="img-fluid" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="project-content d-flex flex-column flex-grow-1 p-4">
                                 <h3 class="project-name">Amor Animal</h3>
@@ -308,7 +373,7 @@
                         </a>
                     </div>
                     <div class="col-12 col-md-4">
-                        <a href="https://www.linkedin.com/in/luan-henrique-4a1a8123b/" target="_blank"
+                        <a href="https://www.linkedin.com/in/luanhenriquerds/" target="_blank"
                             rel="noopener noreferrer" class="contact-box d-flex align-items-center gap-3">
                             <i class="bi bi-linkedin fs-3"></i>
                             <div>
