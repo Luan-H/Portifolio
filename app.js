@@ -18,13 +18,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 2. Add extra shadow/backdrop intensity on scroll
-    window.addEventListener('scroll', () => {
+    const updateNavbarState = () => {
+        if (!navbar) return;
         if (window.scrollY > 40) {
             navbar.classList.add('scrolled');
         } else {
             navbar.classList.remove('scrolled');
         }
-    });
+    };
+    updateNavbarState();
+    window.addEventListener('scroll', updateNavbarState, { passive: true });
 
     // 3. 1-click email copy with visual feedback
     const emailBox = document.getElementById('emailContactBox');

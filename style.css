@@ -50,9 +50,18 @@ a:hover {
 
 /* --- Navbar --- */
 .custom-navbar {
-    background-color: rgba(17, 18, 21, 0.95);
+    background-color: rgba(17, 18, 21, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border-color);
     padding: 1rem 0;
+    transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.custom-navbar.scrolled {
+    background-color: rgba(17, 18, 21, 0.97);
+    border-bottom-color: var(--border-hover);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
 .custom-navbar .navbar-brand {
@@ -85,10 +94,6 @@ a:hover {
 
 .custom-toggler:focus {
     box-shadow: none;
-}
-
-.navbar-span {
-    color: var(--accent);
 }
 
 /* --- Hero Section --- */
@@ -136,10 +141,10 @@ a:hover {
 /* Botões do Hero */
 .btn-main {
     background-color: var(--accent);
-    color: #fff;
+    color: #0b0c0e;
     border: 1px solid var(--accent);
     padding: 0.75rem 1.6rem;
-    font-weight: 500;
+    font-weight: 600;
     font-size: 1rem;
     border-radius: 8px;
     display: inline-flex;
@@ -151,7 +156,7 @@ a:hover {
 .btn-main:hover {
     background-color: var(--accent-hover);
     border-color: var(--accent-hover);
-    color: #fff;
+    color: #0b0c0e;
 }
 
 .btn-secondary-custom {
@@ -412,6 +417,13 @@ a:hover {
 
 .contact-box-email {
     cursor: pointer;
+    font: inherit;
+}
+
+.contact-box-email:focus-visible,
+.contact-box:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
 }
 
 .btn-copy-email {

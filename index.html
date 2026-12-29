@@ -20,15 +20,19 @@
     <meta property="og:title" content="Luan Henrique | Desenvolvedor de Software">
     <meta property="og:description"
         content="Portfólio de Luan Henrique — Desenvolvedor de Software e estudante no IFMT. Projetos com Python, Django, Java, Spring Boot, Flutter e PostgreSQL.">
-    <meta property="og:image" content="https://luanhenrique.dev.br/images/foto.jpeg">
-    <meta property="og:image:alt" content="Foto de Luan Henrique">
+    <meta property="og:image" content="https://luanhenrique.dev.br/images/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo LH e cartão do portfólio de Luan Henrique — Desenvolvedor de Software">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Luan Henrique | Desenvolvedor de Software">
     <meta name="twitter:description"
         content="Portfólio de Luan Henrique — Desenvolvedor de Software e estudante no IFMT. Projetos com Python, Django, Java, Spring Boot, Flutter e PostgreSQL.">
-    <meta name="twitter:image" content="https://luanhenrique.dev.br/images/foto.jpeg">
+    <meta name="twitter:image" content="https://luanhenrique.dev.br/images/og-image.png">
+    <meta name="twitter:image:alt" content="Logo LH e cartão do portfólio de Luan Henrique — Desenvolvedor de Software">
 
     <!-- Favicon & Fonts -->
     <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96x96.png">
@@ -92,8 +96,8 @@
     <!-- Navbar -->
     <nav class="navbar navbar-expand-md fixed-top custom-navbar" id="mainNavbar">
         <div class="container py-1">
-            <a class="navbar-brand" href="#home"><span class="navbar-span">&lt;</span>Luan<span class="text-accent">
-                    Henrique</span> <span class="navbar-span">/&gt;</span></a>
+            <a class="navbar-brand" href="#home"><span class="navbar-span">&lt;</span>Luan <span
+                    class="text-accent">Henrique</span> <span class="navbar-span">/&gt;</span></a>
             <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Abrir menu">
                 <i class="bi bi-list"></i>
@@ -144,21 +148,22 @@
                         </div>
                         <div class="hero-social d-flex justify-content-center justify-content-md-start gap-3 pt-2">
                             <a href="https://github.com/Luan-H" target="_blank" rel="noopener noreferrer"
-                                title="GitHub">
-                                <i class="bi bi-github"></i>
+                                title="GitHub" aria-label="GitHub de Luan Henrique">
+                                <i class="bi bi-github" aria-hidden="true"></i>
                             </a>
                             <a href="https://www.linkedin.com/in/luanhenriquerds/" target="_blank"
-                                rel="noopener noreferrer" title="LinkedIn">
-                                <i class="bi bi-linkedin"></i>
+                                rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn de Luan Henrique">
+                                <i class="bi bi-linkedin" aria-hidden="true"></i>
                             </a>
-                            <a href="mailto:luanhenriquehdia@gmail.com" title="E-mail">
-                                <i class="bi bi-envelope"></i>
+                            <a href="mailto:luanhenriquehdia@gmail.com" title="E-mail"
+                                aria-label="Enviar e-mail para Luan Henrique">
+                                <i class="bi bi-envelope" aria-hidden="true"></i>
                             </a>
                         </div>
                     </div>
                     <div class="col-md-5 text-center">
                         <img src="images/foto.jpeg" alt="Foto de Luan Henrique" class="hero-avatar img-fluid"
-                            fetchpriority="high">
+                            width="330" height="330" fetchpriority="high">
                     </div>
                 </div>
             </div>
@@ -245,8 +250,8 @@
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="project-box h-100 d-flex flex-column">
                             <div class="project-thumb">
-                                <img src="images/multiagenda.png" alt="MultiAgenda" class="img-fluid" loading="lazy"
-                                    decoding="async">
+                                <img src="images/multiagenda.png" alt="MultiAgenda" class="img-fluid" width="593"
+                                    height="460" loading="lazy" decoding="async">
                             </div>
                             <div class="project-content d-flex flex-column flex-grow-1 p-4">
                                 <h3 class="project-name">MultiAgenda</h3>
@@ -274,8 +279,8 @@
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="project-box h-100 d-flex flex-column">
                             <div class="project-thumb">
-                                <img src="images/agenda.png" alt="Agenda de contatos" class="img-fluid" loading="lazy"
-                                    decoding="async">
+                                <img src="images/agenda.png" alt="Agenda de contatos" class="img-fluid" width="722"
+                                    height="546" loading="lazy" decoding="async">
                             </div>
                             <div class="project-content d-flex flex-column flex-grow-1 p-4">
                                 <h3 class="project-name">Agenda de contatos</h3>
@@ -302,8 +307,8 @@
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="project-box h-100 d-flex flex-column">
                             <div class="project-thumb">
-                                <img src="images/amoranimal.png" alt="Amor Animal" class="img-fluid" loading="lazy"
-                                    decoding="async">
+                                <img src="images/amoranimal.webp" alt="Amor Animal" class="img-fluid" width="1200"
+                                    height="615" loading="lazy" decoding="async">
                             </div>
                             <div class="project-content d-flex flex-column flex-grow-1 p-4">
                                 <h3 class="project-name">Amor Animal</h3>
@@ -314,8 +319,8 @@
                                 </p>
                                 <div class="project-tags mb-4">
                                     <span>Django</span>
-                                    <span>FireBase</span>
-                                    <span>BootStrap</span>
+                                    <span>Firebase</span>
+                                    <span>Bootstrap</span>
                                 </div>
                                 <div class="project-actions d-flex flex-wrap align-items-center gap-3 mt-auto pt-2">
                                     <a href="https://amoranimalcuiaba.vercel.app/" target="_blank"
@@ -345,22 +350,24 @@
 
                 <div class="row g-4 mt-2">
                     <div class="col-12 col-md-4">
-                        <div class="contact-box contact-box-email d-flex align-items-center justify-content-between gap-2 position-relative"
-                            id="emailContactBox" role="button" tabindex="0" title="Clique para copiar o e-mail">
+                        <button type="button"
+                            class="contact-box contact-box-email w-100 text-start d-flex align-items-center justify-content-between gap-2 position-relative"
+                            id="emailContactBox" title="Clique para copiar o e-mail"
+                            aria-label="Copiar e-mail luanhenriquehdia@gmail.com">
                             <div class="d-flex align-items-center gap-3">
-                                <i class="bi bi-envelope fs-3"></i>
+                                <i class="bi bi-envelope fs-3" aria-hidden="true"></i>
                                 <div>
                                     <span class="contact-label">E-mail (Clique p/ copiar)</span>
                                     <p class="contact-value mb-0 text-break" id="emailText">luanhenriquehdia@gmail.com
                                     </p>
                                 </div>
                             </div>
-                            <button type="button" class="btn-copy-email" id="btnCopyEmail" aria-label="Copiar e-mail"
-                                title="Copiar e-mail">
+                            <span class="btn-copy-email" aria-hidden="true">
                                 <i class="bi bi-clipboard" id="copyIcon"></i>
-                            </button>
-                            <span class="copy-tooltip" id="copyTooltip"><i class="bi bi-check2 me-1"></i>Copiado!</span>
-                        </div>
+                            </span>
+                            <span class="copy-tooltip" id="copyTooltip" role="status" aria-live="polite"><i
+                                    class="bi bi-check2 me-1" aria-hidden="true"></i>Copiado!</span>
+                        </button>
                     </div>
                     <div class="col-12 col-md-4">
                         <a href="https://github.com/Luan-H" target="_blank" rel="noopener noreferrer"
